@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tóm tắt kiến thức — Điện Điều Khiển Động Cơ (19 trang)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="summary.html" class="brand">
+        <div class="brand-icon">ECU</div>
+        <div>
+          <div class="brand-title">Điện Điều Khiển Động Cơ</div>
+          <div class="brand-sub">Hệ thống hóa 19 trang tài liệu ôn thi</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="summary.html" class="nav-link active">📘 Tóm tắt kiến thức</a>
+        <a href="index.html" class="nav-link">📝 Luyện thi Trắc nghiệm (45 câu)</a>
+        <button id="printBtn" class="icon-btn no-print" type="button" title="In hoặc lưu PDF">🖨️ In tài liệu</button>
+        <button id="themeToggle" class="icon-btn no-print" type="button" title="Đổi giao diện Sáng/Tối">🌙 Tối</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="summary-shell">
+    <!-- Sidebar Mục lục -->
+    <aside class="toc-sidebar">
+      <div class="toc-title">Mục lục ôn tập</div>
+      <input id="searchInput" class="search-box" type="search" placeholder="Tìm nhanh (vd: VOM, THW, IGT, Karman...)" />
+      <ul class="toc-list" id="tocList">
+        <li><a class="toc-link" href="#ch1"><span class="toc-num">1</span>Dụng cụ đo &amp; 4 Lỗi mạch điện</a></li>
+        <li><a class="toc-link" href="#ch2"><span class="toc-num">2</span>Rơ-le &amp; Linh kiện bán dẫn</a></li>
+        <li><a class="toc-link" href="#ch3"><span class="toc-num">3</span>Hệ thống Phun xăng điện tử (EFI)</a></li>
+        <li><a class="toc-link" href="#ch4"><span class="toc-num">4</span>Cảm biến đo gió (MAF / MAP) &amp; Mass</a></li>
+        <li><a class="toc-link" href="#ch5"><span class="toc-num">5</span>Bướm ga, TPS &amp; Bàn đạp ga (APP)</a></li>
+        <li><a class="toc-link" href="#ch6"><span class="toc-num">6</span>Cảm biến THW (ECT) &amp; Cảm biến Oxy</a></li>
+        <li><a class="toc-link" href="#ch7"><span class="toc-num">7</span>Hệ thống Đánh lửa</a></li>
+        <li><a class="toc-link" href="#ch8"><span class="toc-num">8</span>Điều khiển Bơm xăng</a></li>
+        <li><a class="toc-link" href="#pinout"><span class="toc-num">★</span>Bảng tra cứu chân mạch ECU</a></li>
+      </ul>
+      <div style="margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--border);">
+        <a href="index.html" class="btn btn-primary" style="width: 100%;">Vào làm 45 câu trắc nghiệm →</a>
+      </div>
+    </aside>
+
+    <!-- Nội dung chính -->
+    <main class="summary-main" id="summaryMain">
+      <section class="hero-banner">
+        <div>
+          <h1>Tài liệu Ôn thi: Điện Điều Khiển Động Cơ</h1>
+          <p>Tổng hợp đầy đủ 100% nội dung từ 19 trang ghi chép môn Điện điều khiển động cơ: từ kỹ năng đo VOM bắt bệnh mạch điện, rơ-le, bán dẫn, các cảm biến EFI đến hệ thống đánh lửa và điều khiển bơm xăng.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>19</strong><span>Trang tài liệu</span></div>
+          <div class="hero-stat"><strong>8</strong><span>Chương trọng tâm</span></div>
+          <div class="hero-stat"><strong>45</strong><span>Câu trắc nghiệm</span></div>
+        </div>
+      </section>
+
+      <!-- CHƯƠNG 1 -->
+      <article class="chapter-card" id="ch1">
+        <div class="chapter-header">
+          <div>
+            <span class="badge badge-blue">Chương 1</span>
+            <h2>Dụng cụ đo &amp; Chẩn đoán 4 lỗi mạch điện</h2>
+          </div>
+          <span class="chapter-pages">Trang 1 – 2</span>
+        </div>
+
+        <div class="subsec">
+          <h3>1.1. Dụng cụ đo cơ bản</h3>
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>Đồng hồ VOM (Vạn năng)</h4>
+              <ul>
+                <li>Đo <strong>điện áp</strong> (V), <strong>điện trở</strong> (&Omega;).</li>
+                <li>Kiểm tra <strong>thông mạch</strong>: điện trở xấp xỉ 0&Omega; (quy chuẩn thông mạch khi <strong>R &lt; 1 &Omega;</strong>).</li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>Máy đo xung (Oscilloscope)</h4>
+              <ul>
+                <li>Hiển thị dạng <strong>xung điện áp</strong> theo thời gian (xung sin, xung vuông) của các cảm biến tốc độ, đánh lửa, kim phun...</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>1.2. Quy tắc đo điện áp xác định vị trí đứt dây</h3>
+          <div class="callout callout-info">
+            <div class="callout-title">Quy tắc vàng đo điện áp trên mạch hở</div>
+            Từ phụ tải điện trở về cực dương (<strong>+</strong>) sẽ mang <strong>điện áp dương (12V)</strong>; trở về cực âm (<strong>&minus; / mass</strong>) sẽ là <strong>0V</strong>. Vị trí chuyển từ 12V sang 0V chính là điểm hở mạch (đứt dây).
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 760 220" width="760" height="220" role="img" aria-label="Sơ đồ đo điện áp xác định điểm đứt dây">
+              <!-- Battery -->
+              <rect x="20" y="95" width="70" height="80" rx="6" class="svg-bg svg-stroke" stroke-width="2" />
+              <text x="55" y="130" text-anchor="middle" font-size="13" font-weight="700" class="svg-text">Ắc quy</text>
+              <text x="55" y="148" text-anchor="middle" font-size="12" class="svg-subtext">12V</text>
+              <text x="36" y="113" font-size="14" font-weight="700" class="svg-danger-fill">+</text>
+              <text x="72" y="113" font-size="14" font-weight="700" class="svg-text">-</text>
+
+              <!-- Wire path from + -->
+              <line x1="38" y1="95" x2="38" y2="55" class="svg-danger" stroke-width="2.5" />
+              <line x1="38" y1="55" x2="170" y2="55" class="svg-danger" stroke-width="2.5" />
+
+              <!-- Switch a - b -->
+              <circle cx="170" cy="55" r="4" class="svg-primary-fill" />
+              <line x1="170" y1="55" x2="225" y2="35" class="svg-stroke" stroke-width="2.5" />
+              <circle cx="230" cy="55" r="4" class="svg-primary-fill" />
+              <text x="165" y="75" font-size="12" font-weight="700" class="svg-text">a</text>
+              <text x="228" y="75" font-size="12" font-weight="700" class="svg-text">b</text>
+              <text x="200" y="25" text-anchor="middle" font-size="12" class="svg-subtext">Công tắc K</text>
+
+              <!-- Đoạn 1 và Đoạn 2 -->
+              <text x="115" y="45" font-size="12" font-weight="700" class="svg-primary-fill">Đoạn (1)</text>
+              <line x1="230" y1="55" x2="390" y2="55" class="svg-stroke" stroke-width="2.5" />
+              <text x="305" y="45" font-size="12" font-weight="700" class="svg-primary-fill">Đoạn (2)</text>
+
+              <!-- Bóng đèn -->
+              <circle cx="420" cy="55" r="24" class="svg-bg svg-stroke" stroke-width="2.5" />
+              <line x1="403" y1="38" x2="437" y2="72" class="svg-stroke" stroke-width="2" />
+              <line x1="437" y1="38" x2="403" y2="72" class="svg-stroke" stroke-width="2" />
+              <text x="420" y="96" text-anchor="middle" font-size="12" class="svg-subtext">Bóng đèn</text>
+
+              <!-- Điểm c, đoạn 3, điểm d, mass -->
+              <circle cx="365" cy="55" r="4" class="svg-primary-fill" />
+              <text x="365" y="75" text-anchor="middle" font-size="12" font-weight="700" class="svg-text">c (trước đèn)</text>
+
+              <line x1="444" y1="55" x2="620" y2="55" class="svg-stroke" stroke-width="2.5" />
+              <circle cx="515" cy="55" r="4" class="svg-primary-fill" />
+              <text x="515" y="75" text-anchor="middle" font-size="12" font-weight="700" class="svg-text">d (sau đèn)</text>
+              <text x="565" y="45" font-size="12" font-weight="700" class="svg-primary-fill">Đoạn (3)</text>
+
+              <!-- Mass sườn -->
+              <line x1="620" y1="55" x2="620" y2="115" class="svg-stroke" stroke-width="2.5" />
+              <line x1="600" y1="115" x2="640" y2="115" class="svg-stroke" stroke-width="2.5" />
+              <line x1="607" y1="122" x2="633" y2="122" class="svg-stroke" stroke-width="2" />
+              <line x1="614" y1="129" x2="626" y2="129" class="svg-stroke" stroke-width="2" />
+              <text x="620" y="148" text-anchor="middle" font-size="12" class="svg-subtext">Mass sườn</text>
+
+              <!-- Ghi chú kết luận -->
+              <rect x="130" y="120" width="440" height="82" rx="8" class="svg-bg svg-muted" stroke-width="1.5" stroke-dasharray="5,4" />
+              <text x="148" y="144" font-size="13" font-weight="700" class="svg-text">Khi bật công tắc K đóng (đèn không sáng):</text>
+              <text x="148" y="166" font-size="12.5" class="svg-subtext">• Đo tại c = 0V → Đứt đoạn (1) hoặc (2). Đo tiếp tại b: nếu b = 0V → Đứt (1); nếu b = 12V → Đứt (2).</text>
+              <text x="148" y="188" font-size="12.5" class="svg-subtext">• Đo tại d = 12V → Điện đã qua đèn nhưng không về được mass → Đứt đoạn (3) phía mass.</text>
+            </svg>
+            <div class="diagram-caption">Hình 1.1: Phương pháp đo điện áp tại các điểm b, c, d để khoanh vùng vị trí đứt dây (Trang 1).</div>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>1.3. Các lỗi mạch điện thường gặp &amp; Tính toán rơi áp</h3>
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>4 lỗi mạch điện thường gặp (và biến thể)</h4>
+              <ol>
+                <li><strong>Hở mạch (đứt dây):</strong> Không có dòng điện, thiết bị không hoạt động.</li>
+                <li><strong>Ngắn mạch (dương và âm chạm nhau):</strong> Dòng tăng vọt &rarr; <strong>đứt cầu chì</strong>.</li>
+                <li><strong>Điện trở tăng bất thường (tiếp xúc kém / oxy hóa):</strong> Có điện trở phụ tại tiếp điểm &rarr; gây sụt áp tại chỗ tiếp xúc kém &rarr; tải hoạt động yếu (đèn mờ).</li>
+                <li><strong>Chạm dương (+)</strong> và <strong>Chạm mass (&minus;):</strong> Làm sai lệch tín hiệu điện áp gửi về ECU hoặc kích hoạt sai phụ tải.</li>
+              </ol>
+            </div>
+            <div class="info-box">
+              <h4>Ví dụ tính rơi áp mạch nối tiếp (Trang 1 &amp; 2)</h4>
+              <p>Nguồn <strong>12V</strong> qua công tắc K cấp cho 2 bóng đèn mắc nối tiếp: <strong>R<sub>1</sub> = 8 &Omega;</strong> và <strong>R<sub>2</sub> = 4 &Omega;</strong>.</p>
+              <div class="formula-box">
+                R<sub>tđ</sub> = R<sub>1</sub> + R<sub>2</sub> = 8 + 4 = 12 &Omega;<br />
+                I<sub>tđ</sub> = I<sub>1</sub> = I<sub>2</sub> = U<sub>tđ</sub> / R<sub>tđ</sub> = 12 / 12 = <strong>1 A</strong><br />
+                Rơi áp đèn 1: U<sub>R1</sub> = I &middot; R<sub>1</sub> = 1 &middot; 8 = <strong>8 V</strong><br />
+                Rơi áp đèn 2: U<sub>R2</sub> = I &middot; R<sub>2</sub> = 1 &middot; 4 = <strong>4 V</strong>
+              </div>
+              <p style="margin-bottom:0;"><strong>Nếu K mở:</strong> I = 0 A &rArr; U<sub>R1</sub> = 0 V, U<sub>R2</sub> = 0 V (hiệu điện thế giữa 2 đầu mỗi đèn = 0V, đèn không sáng; toàn bộ 12V rơi trên công tắc K).</p>
+              <p style="margin-bottom:0; margin-top:0.4rem;"><strong>Nếu K tiếp xúc kém (R<sub>tiếp điểm</sub> = 3 &Omega;):</strong> Điện áp bị rơi mất trên tiếp điểm K (ví dụ mất 3V tại K), làm giảm áp trên bóng đèn.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>1.4. Bắt bệnh mạch công tắc / cảm biến 2 dây về ECU (Trang 2)</h3>
+          <p>Mạch chuẩn trong ECU: Nguồn <strong>5V</strong> đi qua điện trở nội <strong>R<sub>1</sub></strong> tới chân <strong>a</strong> (dây 1), qua điện trở <strong>R<sub>2</sub></strong> (cảm biến/công tắc) rồi theo dây 2 (điểm <strong>b</strong>) về mass trong ECU.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Thông số đo VOM</th>
+                  <th>Kết luận hư hỏng</th>
+                  <th>Giải thích nguyên lý</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>U<sub>a</sub> = 5 V</strong></td>
+                  <td><span class="badge badge-amber">Đứt dây 2</span></td>
+                  <td>Mạch hở phía mass nên không có dòng chạy qua R<sub>1</sub>, không có sụt áp trên R<sub>1</sub> &rarr; áp tại điểm a giữ nguyên 5V.</td>
+                </tr>
+                <tr>
+                  <td><strong>U<sub>a</sub> = 0 V</strong></td>
+                  <td><span class="badge badge-red">Đứt dây 1</span> (hoặc chạm mass dây 1)</td>
+                  <td>Đứt phía trước điểm đo (từ R<sub>1</sub> ra) hoặc dây 1 bị chạm mass kéo tụt điện áp về 0V.</td>
+                </tr>
+                <tr>
+                  <td><strong>U<sub>a</sub> = 12 V</strong></td>
+                  <td><span class="badge badge-red">Chạm dương dây 1</span></td>
+                  <td>Nguồn bên trong ECU chỉ có 5V; đo được 12V chứng tỏ dây 1 chạm vào dây nguồn 12V bên ngoài.</td>
+                </tr>
+                <tr>
+                  <td><strong>U<sub>b</sub> = 5 V</strong></td>
+                  <td><span class="badge badge-amber">Đứt dây (mass sau b)</span></td>
+                  <td>Không thông về mass sau R<sub>2</sub>, mạch hở tại nhánh mass khiến điện áp 5V truyền qua R<sub>1</sub>, R<sub>2</sub> tới điểm b vẫn là 5V.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <!-- CHƯƠNG 2 -->
+      <article class="chapter-card" id="ch2">
+        <div class="chapter-header">
+          <div>
+            <span class="badge badge-blue">Chương 2</span>
+            <h2>Rơ-le &amp; Linh kiện bán dẫn (Diode, Op-Amp, Transistor)</h2>
+          </div>
+          <span class="chapter-pages">Trang 2 – 4</span>
+        </div>
+
+        <div class="subsec">
+          <h3>2.1. Rơ-le &amp; Cách xác định chân bằng VOM</h3>
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>Tại sao dùng Rơ-le &amp; Đấu ngược Rơ-le?</h4>
+              <ul>
+                <li><strong>Không có rơ-le:</strong> Dòng tải lớn đi trực tiếp qua công tắc &rarr; dễ cháy tiếp điểm công tắc.</li>
+                <li><strong>Có rơ-le:</strong> Công tắc chịu dòng nhỏ kích cuộn dây rơ-le &rarr; đóng tiếp điểm chính chịu dòng lớn cho phụ tải.</li>
+                <li><strong>Nối dây khi dây rơ-le cháy (lắp ngược 1 con rơ-le lại):</strong> Khi mạch điều khiển hoặc dây kích rơ-le bị cháy/sai cực tính, lắp thêm 1 rơ-le phụ đấu đảo lại để cách ly và kích đúng cực cho mạch chính.</li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>Cách đo xác định chân Rơ-le 4 chân &amp; 5 chân (Trang 4)</h4>
+              <p><strong>Rơ-le 4 chân:</strong></p>
+              <ul>
+                <li>Đo thông mạch các cặp chân: cặp nào có điện trở xác định (<strong>R = a</strong>, thường vài chục &Omega;) là <strong>2 chân cuộn dây</strong>.</li>
+                <li>Cặp còn lại có <strong>R = &infin;</strong> là <strong>tiếp điểm thường mở (NO)</strong>. Khi cấp điện vào cuộn dây, cặp này sẽ thông (R = 0).</li>
+              </ul>
+              <p><strong>Rơ-le 5 chân (Chân 1-2: cuộn dây; 3: chung COM; 4: thường đóng NC; 5: thường mở NO):</strong></p>
+              <ol>
+                <li>Đo tìm cặp có điện trở xác định &rarr; <strong>chân 1 – 2</strong> (cuộn dây).</li>
+                <li>Đo trong 3 chân còn lại: cặp nào thông mạch sẵn (<strong>R = 0 &Omega;</strong>) &rarr; đó là cặp <strong>3 – 4</strong> (COM và NC).</li>
+                <li>Chân còn lại không thông với chân nào lúc chưa cấp điện &rarr; chắc chắn là <strong>chân 5 (NO)</strong>.</li>
+                <li>Cấp điện vào <strong>1 – 2</strong>, rồi đo chân <strong>5</strong> với 2 chân của cặp (3, 4): chân nào thông mạch với <strong>5</strong> là <strong>chân 3 (COM)</strong>; chân còn lại hở ra là <strong>chân 4 (NC)</strong>.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 760 190" width="760" height="190" role="img" aria-label="Sơ đồ rơ-le 5 chân và Transistor NPN PNP">
+              <!-- Relay 5 chân -->
+              <rect x="20" y="20" width="210" height="145" rx="8" class="svg-bg svg-stroke" stroke-width="2" />
+              <text x="125" y="40" text-anchor="middle" font-size="13" font-weight="700" class="svg-text">Rơ-le 5 chân</text>
+              <!-- Coil 1-2 -->
+              <line x1="40" y1="135" x2="90" y2="135" class="svg-stroke" stroke-width="2" />
+              <path d="M90 135 q7 -12 14 0 q7 -12 14 0 q7 -12 14 0" fill="none" class="svg-primary" stroke-width="2.2" />
+              <line x1="132" y1="135" x2="210" y2="135" class="svg-stroke" stroke-width="2" />
+              <text x="32" y="139" font-size="12" font-weight="700" class="svg-primary-fill">1</text>
+              <text x="215" y="139" font-size="12" font-weight="700" class="svg-primary-fill">2</text>
+              <!-- Contact 3 - 4 - 5 -->
+              <line x1="40" y1="75" x2="95" y2="75" class="svg-stroke" stroke-width="2" />
+              <circle cx="95" cy="75" r="3.5" class="svg-primary-fill" />
+              <line x1="95" y1="75" x2="155" y2="62" class="svg-stroke" stroke-width="2.5" />
+              <circle cx="155" cy="62" r="3.5" class="svg-stroke svg-bg" stroke-width="2" />
+              <line x1="155" y1="62" x2="210" y2="62" class="svg-stroke" stroke-width="2" />
+              <circle cx="155" cy="95" r="3.5" class="svg-stroke svg-bg" stroke-width="2" />
+              <line x1="155" y1="95" x2="210" y2="95" class="svg-stroke" stroke-width="2" />
+              <text x="30" y="79" font-size="12" font-weight="700" class="svg-text">3</text>
+              <text x="215" y="66" font-size="12" font-weight="700" class="svg-text">4 (NC)</text>
+              <text x="215" y="99" font-size="12" font-weight="700" class="svg-text">5 (NO)</text>
+
+              <!-- Transistor NPN -->
+              <rect x="275" y="20" width="220" height="145" rx="8" class="svg-bg svg-stroke" stroke-width="2" />
+              <text x="385" y="40" text-anchor="middle" font-size="13" font-weight="700" class="svg-text">Transistor NPN (Thay rơ-le)</text>
+              <circle cx="385" cy="95" r="24" class="svg-bg svg-stroke" stroke-width="2" />
+              <line x1="375" y1="80" x2="375" y2="110" class="svg-stroke" stroke-width="3" />
+              <line x1="330" y1="95" x2="375" y2="95" class="svg-primary" stroke-width="2" />
+              <line x1="375" y1="87" x2="395" y2="73" class="svg-stroke" stroke-width="2" />
+              <line x1="395" y1="73" x2="395" y2="55" class="svg-stroke" stroke-width="2" />
+              <line x1="375" y1="103" x2="395" y2="117" class="svg-stroke" stroke-width="2" />
+              <line x1="395" y1="117" x2="395" y2="135" class="svg-stroke" stroke-width="2" />
+              <!-- Arrow out -->
+              <polygon points="393,115 384,113 389,106" class="svg-danger-fill" />
+              <text x="315" y="99" font-size="12" font-weight="700" class="svg-primary-fill">B</text>
+              <text x="403" y="63" font-size="12" font-weight="700" class="svg-text">C (+)</text>
+              <text x="403" y="135" font-size="12" font-weight="700" class="svg-text">E (mass)</text>
+              <text x="385" y="156" text-anchor="middle" font-size="11.5" class="svg-danger-fill">Kích dương (+) 0,7V chân B → Dẫn</text>
+
+              <!-- Transistor PNP -->
+              <rect x="520" y="20" width="220" height="145" rx="8" class="svg-bg svg-stroke" stroke-width="2" />
+              <text x="630" y="40" text-anchor="middle" font-size="13" font-weight="700" class="svg-text">Transistor PNP</text>
+              <circle cx="630" cy="95" r="24" class="svg-bg svg-stroke" stroke-width="2" />
+              <line x1="620" y1="80" x2="620" y2="110" class="svg-stroke" stroke-width="3" />
+              <line x1="575" y1="95" x2="620" y2="95" class="svg-primary" stroke-width="2" />
+              <line x1="620" y1="87" x2="640" y2="73" class="svg-stroke" stroke-width="2" />
+              <line x1="640" y1="73" x2="640" y2="55" class="svg-stroke" stroke-width="2" />
+              <line x1="620" y1="103" x2="640" y2="117" class="svg-stroke" stroke-width="2" />
+              <line x1="640" y1="117" x2="640" y2="135" class="svg-stroke" stroke-width="2" />
+              <!-- Arrow in -->
+              <polygon points="622,86 631,84 627,77" class="svg-primary-fill" />
+              <text x="560" y="99" font-size="12" font-weight="700" class="svg-primary-fill">B</text>
+              <text x="648" y="63" font-size="12" font-weight="700" class="svg-text">E (+)</text>
+              <text x="648" y="135" font-size="12" font-weight="700" class="svg-text">C (mass)</text>
+              <text x="630" y="156" text-anchor="middle" font-size="11.5" class="svg-primary-fill">Kích âm (mass) chân B → Dẫn</text>
+            </svg>
+            <div class="diagram-caption">Hình 2.1: Rơ-le 5 chân và Transistor NPN / PNP dùng thay thế rơ-le trong ECU (Trang 4).</div>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>2.2. Đi-ốt, Zener, OPAM &amp; Transistor</h3>
+          <div class="grid-3">
+            <div class="info-box">
+              <h4>Đi-ốt &amp; Đi-ốt Zener</h4>
+              <ul>
+                <li><strong>Đi-ốt thường:</strong> Chỉ cho dòng điện đi qua theo <strong>1 chiều</strong> từ Anode (+) sang Cathode (&minus;).</li>
+                <li><strong>Đi-ốt Zener:</strong> Cho phép dòng điện <strong>đủ lớn đi qua theo chiều ngược lại</strong> (khi đạt ngưỡng điện áp Zener) &rarr; dùng để ổn áp, bảo vệ mạch.</li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>OPAM (Mạch so sánh)</h4>
+              <ul>
+                <li>Có 2 ngõ vào so sánh <strong>U<sub>+</sub></strong> và <strong>U<sub>&minus;</sub></strong>, ngõ ra <strong>V<sub>out</sub></strong> dạng xung vuông.</li>
+                <li>Nếu <strong>U<sub>+</sub> &gt; U<sub>&minus;</sub></strong> &rarr; dẫn &rarr; <strong>V<sub>out</sub> mức cao</strong>.</li>
+                <li>Nếu <strong>U<sub>+</sub> &lt; U<sub>&minus;</sub></strong> &rarr; ngắt &rarr; <strong>V<sub>out</sub> mức thấp</strong>.</li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>Transistor (Thay rơ-le)</h4>
+              <ul>
+                <li><strong>Loại NPN (mũi tên đi ra):</strong> Kích điện áp dương (<strong>0,7 V</strong>) vào chân B &rarr; dẫn từ C sang E.</li>
+                <li><strong>Loại PNP (mũi tên đi vào):</strong> Kích <strong>mass (âm)</strong> vào chân B &rarr; dẫn.</li>
+                <li>Dùng công tắc nhỏ kích chân B để đóng ngắt dòng lớn cho tải (mô-tơ, rơ-le, bô-bin, kim phun).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CHƯƠNG 3 -->
+      <article class="chapter-card" id="ch3">
+        <div class="chapter-header">
+          <div>
+            <span class="badge badge-blue">Chương 3</span>
+            <h2>Hệ thống Điều khiển Phun xăng điện tử (EFI)</h2>
+          </div>
+          <span class="chapter-pages">Trang 5 – 7</span>
+        </div>
+
+        <div class="subsec">
+          <h3>3.1. Cấu trúc 3 khối &amp; 3 điểm mới</h3>
+          <ul>
+            <li><strong>Sơ đồ 3 khối:</strong> <code>Đầu vào (Cảm biến)</code> &rarr; <code>ECU (Xử lý)</code> &rarr; <code>Đầu ra (Cơ cấu chấp hành)</code>. Các cảm biến gửi tín hiệu về ECU để tính toán điều khiển phun xăng và đánh lửa.</li>
+            <li><strong>3 trang bị mới trên hệ thống hiện đại:</strong> (1) Cảm biến Oxy, (2) Cảm biến áp suất sau bướm ga (MAP), (3) Bướm ga điện.</li>
+          </ul>
+        </div>
+
+        <div class="subsec">
+          <h3>3.2. Công thức Lượng phun &amp; Các chế độ hiệu chỉnh</h3>
+          <div class="formula-box">
+            Tỉ lệ / Lượng phun (Q) = Lượng phun cơ bản (Q<sub>cb</sub>) &plusmn; Lượng phun hiệu chỉnh (Q<sub>hc</sub>)<br />
+            Tỉ lệ hòa khí lý tưởng (A/F = 14,7 : 1) &rArr; <strong>m<sub>f</sub> = m<sub>a</sub> / 14,7</strong> &nbsp;(hoặc Q<sub>cb</sub> = m<sub>a</sub> / m<sub>f</sub>)
+          </div>
+
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>Các chế độ TĂNG lượng phun (+ Q<sub>hc</sub> - Làm đậm)</h4>
+              <ul>
+                <li><strong>Chế độ khởi động:</strong> ECU nhận tín hiệu <span class="pin">ST</span> &rarr; tăng lượng phun (đậm).</li>
+                <li><strong>Chế độ hâm nóng (T &lt; 80&deg;C):</strong> Cảm biến nhiệt độ nước làm mát báo thấp &rarr; làm đậm. Ở nơi khí hậu lạnh (mật độ gió cao, khó bay hơi) &rarr; tăng lượng phun.</li>
+                <li><strong>Chế độ tải nặng (leo dốc / chở nặng):</strong> Đạp nhiều ga nhưng tốc độ động cơ thấp. ECU nhận biết qua <strong>cảm biến vị trí bướm ga</strong> + <strong>cảm biến tốc độ động cơ (trục khuỷu)</strong> gồm 2 tín hiệu: tốc độ động cơ <span class="pin">Ne</span> và thời điểm đánh lửa/vị trí trục khuỷu <span class="pin">G</span>.</li>
+              </ul>
+              <div class="callout callout-warn" style="margin-bottom:0;">
+                <div class="callout-title">Quy tắc dự phòng (Fail-safe)</div>
+                Nếu <strong>cảm biến trục khuỷu hư</strong> &rarr; ECU lấy tín hiệu <strong>cảm biến trục cam để chạy dự phòng</strong>.
+              </div>
+            </div>
+
+            <div class="info-box">
+              <h4>Chế độ GIẢM / CẮT nhiên liệu (&minus; Q<sub>hc</sub> - Lao dốc)</h4>
+              <ul>
+                <li><strong>Điều kiện cắt nhiên liệu khi giảm tốc / lao dốc:</strong> Độ mở bướm ga = <strong>0&deg;</strong> (đóng hoàn toàn) <strong>VÀ</strong> tốc độ động cơ <strong>Ne cao</strong> &rArr; giảm Q<sub>hc</sub>.</li>
+                <li>Nếu <strong>Q<sub>hc</sub> = Q<sub>cb</sub></strong> (trừ đi bằng 0) &rArr; <strong>Q = 0 (Ngừng phun xăng hoàn toàn)</strong>.</li>
+                <li><strong>Ví dụ đồng hồ tiêu hao:</strong> Thành phố: 8 km/L; Cao tốc: 28 km/L; Lao dốc (ngắt phun): <strong>99,9 km/L</strong>.</li>
+              </ul>
+              <div class="callout callout-tip" style="margin-bottom:0;">
+                <div class="callout-title">Câu hỏi kinh điển: Lao dốc cài số vs Về số "0" (Mo)?</div>
+                <ul style="margin:0; padding-left:1.1rem;">
+                  <li><strong>TH1 (Cài số, Ne = 2500 v/p, máy gầm):</strong> Bánh xe kéo động cơ quay, bướm ga đóng, Ne cao &rarr; ECU hiểu đang lao dốc &rarr; <strong>ngắt phun xăng (Q = 0)</strong>.</li>
+                  <li><strong>TH2 (Về số "0", Ne = 700 v/p, máy êm):</strong> Bánh xe không kéo động cơ, bướm ga đóng, Ne = 700 v/p &rarr; ECU nhận diện chạy không tải &rarr; <strong>vẫn phun nhiên liệu duy trì nổ</strong>.</li>
+                  <li>&rArr; <strong>Kết luận: TH2 (về mo) hao xăng hơn!</strong> (Ngoài ra cài số còn tận dụng phanh động cơ an toàn hơn).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>3.3. Điều khiển phản hồi (Cảm biến Oxy - Trang 7)</h3>
+          <ul>
+            <li>Đo nồng độ Oxy trong khí thải để hiệu chỉnh vòng kín:</li>
+            <li><strong>Nhiều Oxy trong khí thải</strong> &rarr; lần phun trước bị <strong>nhạt</strong> &rarr; <strong>tăng tỉ lệ phun (+ Q<sub>hc</sub>)</strong>.</li>
+            <li><strong>Ít Oxy trong khí thải</strong> &rarr; lần phun trước bị <strong>đậm</strong> &rarr; <strong>giảm tỉ lệ phun (&minus; Q<sub>hc</sub>)</strong>.</li>
+            <li><strong>Ngoại lệ:</strong> Khi nhiệt độ động cơ thấp &rarr; phải làm đậm &rarr; <strong>không điều khiển phản hồi</strong> (vòng hở).</li>
+            <li><strong>Hư hỏng cảm biến Oxy:</strong> Nhận diện sai hòa khí đậm thành nhạt (hoặc ngược lại) &rarr; xe rung giật, hao xăng hoặc tắt máy.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CHƯƠNG 4 -->
+      <article class="chapter-card" id="ch4">
+        <div class="chapter-header">
+          <div>
+            <span class="badge badge-blue">Chương 4</span>
+            <h2>Cảm biến đo gió (MAF / MAP) &amp; Chân Mass ECU</h2>
+          </div>
+          <span class="chapter-pages">Trang 3, 7 – 11</span>
+        </div>
+
+        <div class="subsec">
+          <h3>4.1. Phân biệt chân Mass ECU &amp; Quy trình 5 bước kiểm tra</h3>
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>Phân biệt <span class="pin">E1</span> và <span class="pin">E2</span> (Trang 8)</h4>
+              <ul>
+                <li><span class="pin">E2</span> <strong>(Mass hộp / Mass cảm biến):</strong> Nối về chân <span class="pin">E1</span> bên trong ECU (<strong>tuyệt đối không</strong> nối thẳng ra mass sườn để tránh nhiễu sai số cho cảm biến).</li>
+                <li><span class="pin">E1</span> <strong>(Mass sườn / Mass thiết bị):</strong> Nối trực tiếp về cực âm ắc quy (sườn xe).</li>
+                <li>Các chân nguồn ECU: <span class="pin">+B / +B1 / B</span> (nguồn qua khóa/rơ-le chính), <span class="pin">BAT</span> (nguồn thường trực ắc quy), <span class="pin">VC</span> (nguồn ổn áp 5V cấp ra cảm biến).</li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>5 bước kiểm tra khi xe không nổ (Trang 8)</h4>
+              <ol>
+                <li><strong>B1:</strong> Tách dây <span class="pin">VC</span> (tránh cảm biến chập kéo sụt nguồn 5V của hộp).</li>
+                <li><strong>B2:</strong> Cấp nguồn cho ECU.</li>
+                <li><strong>B3:</strong> Đo tín hiệu nguồn <span class="pin">VC</span> (chuẩn <strong>U = 5 V</strong>).</li>
+                <li><strong>B4:</strong> Kiểm tra tín hiệu điều khiển lửa (<span class="pin">IGT</span>).</li>
+                <li><strong>B5:</strong> Kiểm tra tín hiệu phun xăng.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>4.2. Phân loại hệ thống đo gió: L-EFI vs D-EFI (Trang 7)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Hệ thống</th>
+                  <th>Vị trí &amp; Tên cảm biến</th>
+                  <th>Đại lượng đo &amp; Nguyên lý</th>
+                  <th>Các loại cụ thể</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Đời cũ: L-EFI</strong><br />(Đo gió gián tiếp)</td>
+                  <td>Đặt <strong>trước bướm ga</strong><br />Cảm biến lưu lượng khí nạp (<strong>MAF</strong>)</td>
+                  <td>
+                    • <strong>Cách 1:</strong> Đo thể tích V<sub>a</sub> &rarr; m<sub>a</sub> = V<sub>a</sub> &middot; D (D phụ thuộc vị trí địa lý/nhiệt độ/áp suất) &rarr; m<sub>f</sub> = m<sub>a</sub> / 14,7.<br />
+                    • <strong>Cách 2:</strong> Đo trực tiếp khối lượng gió m<sub>a</sub> &rarr; m<sub>f</sub>.
+                  </td>
+                  <td>
+                    • Đo thể tích: <strong>Cánh trượt</strong>, <strong>Karman</strong>.<br />
+                    • Đo khối lượng: <strong>Dây nhiệt</strong>.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Đời mới: D-EFI</strong><br />(Đo gió trực tiếp)</td>
+                  <td>Đặt <strong>sau bướm ga</strong><br />Cảm biến áp suất đường nạp (<strong>MAP</strong>)</td>
+                  <td>
+                    Trước bướm ga P<sub>K</sub> = 1 at; sau bướm ga P<sub>a</sub> &le; 1 at (phụ thuộc độ mở bướm ga &amp; tốc độ động cơ).<br />
+                    Bướm ga mở lớn &uarr; &rarr; gió &uarr; &rarr; áp suất P<sub>a</sub> &uarr; &rarr; xăng &uarr;.
+                  </td>
+                  <td>Cảm biến áp suất đường nạp <strong>MAP</strong> (3 chân: <span class="pin">VC</span>, <span class="pin">E2</span>, <span class="pin">PIM</span>).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="callout callout-info"><strong>Lưu ý:</strong> Một động cơ chỉ dùng <strong>1 trong 2</strong> cảm biến đo gió (hoặc <strong>MAF</strong> hoặc <strong>MAP</strong>).</p>
+        </div>
+
+        <div class="subsec">
+          <h3>4.3. Chi tiết 4 loại cảm biến đo gió (Trang 8 – 11)</h3>
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>1. MAF loại Cánh trượt (Trang 8–9)</h4>
+              <ul>
+                <li><strong>Cấu tạo:</strong> Cánh trượt, cánh giảm chấn (buồng giảm chấn), lưỡi gà + chiết áp (biến trở).</li>
+                <li><strong>3 chân chính:</strong> <span class="pin">VC</span> (5V), <span class="pin">E2</span> (mass), <span class="pin">VS</span> (tín hiệu về ADC của ECU).</li>
+                <li><strong>Nguyên lý cầu phân áp (áp nghịch):</strong> Gió ít &rarr; R nhỏ &rarr; <strong>U<sub>VS</sub> cao</strong>. Gió nhiều &rarr; R tăng &rarr; <strong>U<sub>VS</sub> thấp</strong>.</li>
+                <li><strong>Nhược điểm:</strong> Sinh điện trở tiếp xúc &rarr; sai số đo áp (khi R tăng bất thường làm U<sub>VS</sub> thấp &rarr; ECU tưởng gió nhiều &rarr; bơm xăng nhiều gây đậm).</li>
+                <li><strong>Tích hợp thêm trên cụm cánh trượt:</strong>
+                  <ul>
+                    <li>Công tắc bơm xăng <span class="pin">FC</span> &ndash; <span class="pin">E1</span>: có gió mở cánh trượt &rarr; K đóng &rarr; cấp dòng bơm xăng quay.</li>
+                    <li>Cảm biến nhiệt độ khí nạp <span class="pin">THA</span> &ndash; <span class="pin">E2</span> (xài chung E2, độ bền cao).</li>
+                  </ul>
+                </li>
+                <li><strong>Đo kiểm:</strong> Cấp 5V vào VC, mass E2, đo V tại VS. Đẩy cánh trượt (V<sub>a</sub>&uarr;) &rarr; U<sub>VS</sub> giảm dần &rarr; OK.</li>
+              </ul>
+            </div>
+
+            <div class="info-box">
+              <h4>2. MAF loại Karman quang (Trang 9)</h4>
+              <ul>
+                <li><strong>Nguyên lý dòng xoáy Karman:</strong> Dòng khí chảy tầng qua thanh tạo xoáy (tam giác) chuyển thành chảy rối tạo các xoáy Karman.</li>
+                <li><strong>Cấu tạo:</strong> Bộ tạo xoáy, đèn LED, gương phản xạ, Photo-transistor.</li>
+                <li><strong>Chân mạch:</strong> <span class="pin">VC</span> (5V), <span class="pin">E2</span>, <span class="pin">KS</span> (tín hiệu xung vuông).</li>
+                <li><strong>Hoạt động:</strong> LED luôn sáng. Gió vào nhiều &rarr; xoáy nhiều &rarr; gương rung mạnh &rarr; tần số đóng ngắt Photo-transistor tăng:
+                  <ul>
+                    <li>Tia sáng chiếu vào T &rarr; T dẫn &rarr; <strong>0 &lt; U<sub>KS</sub> &lt; 5V (mức thấp)</strong>.</li>
+                    <li>Tia sáng bị ngắt &rarr; T ngắt &rarr; <strong>U<sub>KS</sub> = 5V (mức cao)</strong>.</li>
+                  </ul>
+                </li>
+                <li>&rArr; ECU đọc xung vuông tại <span class="pin">KS</span>: <strong>xung dày = gió nhiều</strong>; <strong>xung thưa = gió ít</strong>.</li>
+                <li><strong>Đo kiểm:</strong> Lắp mạch, thổi gió giả tín hiệu &rarr; xung dày lên (đèn LED thử chớp tắt nhanh) &rarr; OK.</li>
+              </ul>
+            </div>
+
+            <div class="info-box">
+              <h4>3. MAF loại Dây nhiệt (Trang 10)</h4>
+              <ul>
+                <li><strong>Cấu tạo:</strong> Dây sấy <strong>R<sub>H</sub></strong> (có dòng qua thì tỏa nhiệt) + nhiệt điện trở âm <strong>R<sub>a</sub></strong> (t&deg;&uarr; &rarr; R&darr;, t&deg;&darr; &rarr; R&uarr;) + tích hợp đo nhiệt độ khí nạp.</li>
+                <li><strong>Chân mạch:</strong> <span class="pin">B</span> (12V), <span class="pin">VG+</span> (tín hiệu), <span class="pin">VG&minus;</span> (mass).</li>
+                <li><strong>Nguyên lý cầu phân áp + OPAM:</strong> Các điện trở R<sub>a</sub>, R<sub>3</sub>, R<sub>2</sub> và R<sub>H</sub>, R<sub>4</sub>, R<sub>1</sub> mắc thành <strong>2 cầu phân áp (cầu Wheatstone)</strong> nối vào OPAM. Khi gió tăng (m<sub>a</sub>&uarr;) &rarr; làm nguội dây sấy (T<sub>RH</sub>&darr;) &rarr; làm lệch cầu phân áp (U<sub>&minus;OPAM</sub> &lt; U<sub>+OPAM</sub>) &rarr; OPAM dẫn &rarr; Transistor truyền dẫn tăng dòng điện cấp cho dây sấy để giữ nhiệt độ dây sấy không đổi.</li>
+                <li>ECU dựa vào điện áp/dòng cấp cho dây sấy (<span class="pin">VG+</span>) để tính khối lượng gió m<sub>a</sub>.</li>
+                <li><strong>Đo kiểm:</strong> Cấp 12V vào B, mass VG&minus;, đo V tại VG+. Thổi gió vào &rarr; điện áp <strong>V tăng lên</strong> &rarr; OK.</li>
+                <li><strong>Nhược điểm:</strong> Dây sấy rất mảnh nên <strong>dễ đứt</strong>.</li>
+              </ul>
+            </div>
+
+            <div class="info-box">
+              <h4>4. Cảm biến áp suất đường nạp MAP (Trang 3 &amp; 11)</h4>
+              <ul>
+                <li><strong>Chân mạch (3 chân):</strong> <span class="pin">VC</span> (5V), <span class="pin">E2</span> (mass), <span class="pin">PIM</span> (tín hiệu).</li>
+                <li><strong>Nguyên lý:</strong> Dựa vào độ cong của màng silicon/áp điện trở khi áp suất đường nạp sau bướm ga P<sub>a</sub> thay đổi:
+                  <ul>
+                    <li>Chưa nổ máy (thông khí quyển, chênh áp P = 0) &rarr; áp suất tuyệt đối lớn nhất (~1 at) &rarr; U<sub>PIM</sub> cao.</li>
+                    <li>Đạp ga lớn &rarr; gió vào nhiều &rarr; P<sub>a</sub> tăng &rarr; U<sub>PIM</sub> tăng &rarr; xăng phun tăng.</li>
+                    <li>Nổ cầm chừng (chân không lớn, P<sub>a</sub> thấp) &rarr; màng cong nhiều &rarr; U<sub>PIM</sub> thấp.</li>
+                  </ul>
+                </li>
+                <li><strong>Đo kiểm 3 bước:</strong>
+                  <ol>
+                    <li>B1: Lắp mạch cấp 5V vào VC, mass E2, đo V tại PIM.</li>
+                    <li>B2: Dùng bơm tay/hút nhẹ tạo chân không vào ống chân không của MAP.</li>
+                    <li>B3: Quan sát đồng hồ giảm từ ~3–4V về gần 0V &rarr; OK.</li>
+                  </ol>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 760 215" width="760" height="215" role="img" aria-label="Sơ đồ Cánh trượt, Karman và Dây nhiệt">
+              <!-- Cánh trượt -->
+              <rect x="15" y="15" width="230" height="185" rx="8" class="svg-bg svg-stroke" stroke-width="1.8" />
+              <text x="130" y="36" text-anchor="middle" font-size="12.5" font-weight="700" class="svg-text">Cánh trượt (Cầu phân áp)</text>
+              <line x1="65" y1="55" x2="65" y2="160" class="svg-stroke" stroke-width="2" />
+              <rect x="57" y="75" width="16" height="60" class="svg-bg svg-stroke" stroke-width="2" />
+              <line x1="65" y1="55" x2="180" y2="55" class="svg-danger" stroke-width="2" />
+              <line x1="65" y1="160" x2="180" y2="160" class="svg-stroke" stroke-width="2" />
+              <line x1="73" y1="105" x2="180" y2="105" class="svg-primary" stroke-width="2" />
+              <polygon points="75,105 84,101 84,109" class="svg-primary-fill" />
+              <text x="186" y="59" font-size="11.5" font-weight="700" class="svg-danger-fill">VC (5V)</text>
+              <text x="186" y="109" font-size="11.5" font-weight="700" class="svg-primary-fill">VS → ADC</text>
+              <text x="186" y="164" font-size="11.5" font-weight="700" class="svg-text">E2 (Mass)</text>
+              <text x="130" y="187" text-anchor="middle" font-size="11" class="svg-subtext">V gió ↑ → U_VS ↓</text>
+
+              <!-- Karman -->
+              <rect x="265" y="15" width="230" height="185" rx="8" class="svg-bg svg-stroke" stroke-width="1.8" />
+              <text x="380" y="36" text-anchor="middle" font-size="12.5" font-weight="700" class="svg-text">Karman quang (Xung vuông)</text>
+              <!-- Thanh tạo xoáy -->
+              <polygon points="295,95 315,78 315,112" class="svg-primary-fill" opacity="0.25" stroke="var(--primary)" stroke-width="2" />
+              <path d="M272 88 h18 M272 102 h18" class="svg-stroke" stroke-width="2" />
+              <text x="305" y="128" text-anchor="middle" font-size="10.5" class="svg-subtext">Bộ tạo xoáy</text>
+              <!-- LED & Photo-T -->
+              <rect x="355" y="55" width="125" height="90" rx="6" class="svg-bg svg-muted" stroke-width="1.5" />
+              <text x="372" y="75" font-size="11" font-weight="700" class="svg-danger-fill">LED (luôn sáng)</text>
+              <text x="372" y="96" font-size="11" class="svg-subtext">→ Gương rung</text>
+              <text x="372" y="117" font-size="11" font-weight="700" class="svg-primary-fill">Photo-Transistor</text>
+              <text x="372" y="136" font-size="11" font-weight="700" class="svg-text">Chân KS: 0–5V</text>
+              <text x="380" y="187" text-anchor="middle" font-size="11" class="svg-subtext">Gió ↑ → Xung vuông dày</text>
+
+              <!-- Dây nhiệt -->
+              <rect x="515" y="15" width="230" height="185" rx="8" class="svg-bg svg-stroke" stroke-width="1.8" />
+              <text x="630" y="36" text-anchor="middle" font-size="12.5" font-weight="700" class="svg-text">Dây nhiệt (Cầu + OPAM)</text>
+              <!-- Bridge diamond -->
+              <polygon points="600,62 645,98 600,134 555,98" fill="none" class="svg-stroke" stroke-width="1.8" />
+              <text x="562" y="78" font-size="11" font-weight="700" class="svg-primary-fill">Ra</text>
+              <text x="625" y="78" font-size="11" font-weight="700" class="svg-danger-fill">RH</text>
+              <polygon points="665,78 665,118 702,98" class="svg-bg svg-primary" stroke-width="2" />
+              <text x="678" y="102" text-anchor="middle" font-size="10" font-weight="700" class="svg-primary-fill">OPAM</text>
+              <line x1="702" y1="98" x2="735" y2="98" class="svg-stroke" stroke-width="2" />
+              <text x="630" y="158" text-anchor="middle" font-size="11" font-weight="700" class="svg-text">B (12V) | VG+ (tín hiệu) | VG-</text>
+              <text x="630" y="187" text-anchor="middle" font-size="11" class="svg-subtext">Gió ↑ → Dòng giữ nhiệt ↑ → U_VG+ ↑</text>
+            </svg>
+            <div class="diagram-caption">Hình 4.1: Sơ đồ nguyên lý 3 loại cảm biến đo lưu lượng khí nạp MAF (Trang 8–10).</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CHƯƠNG 5 -->
+      <article class="chapter-card" id="ch5">
+        <div class="chapter-header">
+          <div>
+            <span class="badge badge-blue">Chương 5</span>
+            <h2>Bướm ga, Cảm biến vị trí bướm ga (TPS) &amp; Bàn đạp ga (APP)</h2>
+          </div>
+          <span class="chapter-pages">Trang 11 – 13</span>
+        </div>
+
+        <div class="subsec">
+          <h3>5.1. Phân loại Bướm ga (Trang 11)</h3>
+          <div class="grid-3">
+            <div class="info-box">
+              <h4>Bướm ga cơ</h4>
+              <ul>
+                <li>Dùng <strong>cáp ga + lò xo hồi vị</strong>.</li>
+                <li><strong>Có đường đi tắt</strong> (van không tải ISC) qua bướm ga.</li>
+                <li>Cảm biến TPS có <strong>3 – 4 chân</strong>.</li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>Bướm ga điện (ETCS-i)</h4>
+              <ul>
+                <li>Dùng <strong>mô-tơ bướm ga + cảm biến bàn đạp ga</strong>.</li>
+                <li><strong>Không có đường đi tắt</strong> (mô-tơ tự mở khe nhỏ chạy không tải).</li>
+                <li>Cảm biến TPS có <strong>5 – 6 chân</strong>.</li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>Bướm ga ly hợp (CCS - Ga tự động)</h4>
+              <ul>
+                <li>Gồm mô-tơ + <strong>ly hợp đóng mở từ</strong> + lò xo hồi vị.</li>
+                <li><strong>Khi đạp phanh:</strong> ngắt ly hợp giữa mô-tơ và bướm ga &rarr; lò xo hồi vị kéo bướm ga đóng hoàn toàn lập tức &rarr; ngưng ga tự động.</li>
+              </ul>
+            </div>
+          </div>
+          <p style="margin-top:0.75rem;"><strong>Nhiệm vụ cảm biến vị trí bướm ga (TPS):</strong> (1) Báo độ mở / vị trí bướm ga; (2) Điều khiển góc đánh lửa sớm; (3) Tín hiệu kích hoạt điều khiển tải (tăng tốc, ngắt phun khi giảm tốc, hộp số...).</p>
+        </div>
+
+        <div class="subsec">
+          <h3>5.2. Phân loại &amp; Cách xác định chân TPS (Trang 12–13)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Loại cảm biến TPS</th>
+                  <th>Các chân mạch</th>
+                  <th>Nguyên lý hoạt động &amp; Cách xác định chân bằng VOM</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Biến trở 1 tín hiệu (3 chân)</strong></td>
+                  <td><span class="pin">VC</span> (5V), <span class="pin">E2</span> (mass), <span class="pin">VTA</span> / <span class="pin">TPS</span></td>
+                  <td>
+                    • Bướm ga mở lớn &rarr; rơi áp cầu trên giảm &rarr; <strong>U<sub>VTA</sub> tăng</strong>. Đóng hoàn toàn = <strong>U<sub>VTA min</sub></strong> &rarr; ECU kích hoạt không tải.<br />
+                    • <strong>Cách đo xác định:</strong> Đo 3 cặp (1-2, 1-3, 2-3): cặp có <strong>R lớn nhất không đổi khi xoay</strong> là <span class="pin">VC, E2</span> &rArr; chân còn lại là <span class="pin">VTA</span>. Đo <span class="pin">VTA</span> với 2 chân kia rồi xoay mở bướm ga: chân nào có <strong>R giảm dần</strong> là <span class="pin">VC</span>, chân kia là <span class="pin">E2</span>.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Biến trở 1 tín hiệu (4 chân)</strong></td>
+                  <td><span class="pin">VC</span>, <span class="pin">E2</span>, <span class="pin">VTA</span>, <span class="pin">IDL</span></td>
+                  <td>
+                    • Khi bướm ga đóng hoàn toàn: tiếp điểm <span class="pin">IDL</span> đóng nối về <span class="pin">E2</span> &rArr; <strong>U<sub>IDL</sub> = 0V</strong>.<br />
+                    • Khi bướm ga mở: tiếp điểm hở &rArr; <strong>U<sub>IDL</sub> &gt; 0V</strong> (5V/12V).<br />
+                    • <strong>Cách đo:</strong> Đo các cặp chân: chân nào chỉ thông với 1 chân (E2) khi đóng hoàn toàn và hở (R = &infin;) với VC và mọi chân khác khi mở bướm ga là <span class="pin">IDL</span>. 3 chân còn lại đo giống loại 3 chân.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Biến trở 2 tín hiệu (6 chân - Bướm ga điện)</strong></td>
+                  <td><span class="pin">VC</span>, <span class="pin">E2</span>, <span class="pin">VTA1</span>, <span class="pin">VTA2</span>, <span class="pin">M+</span>, <span class="pin">M&minus;</span></td>
+                  <td>
+                    • Có <strong>2 chân tín hiệu</strong> (<span class="pin">VTA1, VTA2</span>) để <strong>xác định hư hỏng</strong> và <strong>dự phòng</strong>.<br />
+                    • Điện áp 2 chân thay đổi <strong>đồng bộ</strong> &rarr; bình thường. Điện áp 2 chân <strong>nghịch nhau / sai quy luật</strong> &rarr; báo lỗi hư hỏng.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Loại Hall</strong></td>
+                  <td>1 tín hiệu: 3 chân<br />2 tín hiệu: 4 chân (cơ) / 6 chân (điện)</td>
+                  <td>Dựa vào <strong>hiệu ứng Hall</strong>: phần tử Hall đặt trong từ trường thay đổi tạo ra điện áp (~<strong>0,25 V</strong>) khuếch đại thành tín hiệu vị trí.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>5.3. Cảm biến vị trí bàn đạp ga APP (Trang 13)</h3>
+          <ul>
+            <li><strong>Nhiệm vụ:</strong> Báo vị trí bàn đạp ga để ECU điều khiển mô-tơ mở bướm ga tương ứng; phát hiện trạng thái đạp ga đột ngột.</li>
+            <li><strong>Phân loại (2 tín hiệu – 6 chân):</strong> Có 2 loại là <strong>Biến trở (6 chân)</strong> và <strong>Hall (6 chân)</strong>.</li>
+            <li><strong>Đặc điểm cấu tạo mạch:</strong> <strong>Mỗi bộ (kênh 1 &amp; kênh 2) đều xài riêng hoàn toàn</strong> (2 chân nguồn riêng, 2 chân tín hiệu riêng, 2 chân mass riêng).</li>
+            <li><strong>Chế độ hư hỏng (Limp-home):</strong>
+              <ul>
+                <li>Mất <strong>1 tín hiệu</strong>: ECU giới hạn tốc độ động cơ <strong>&lt; 4000 rpm</strong> (khoảng 25% tải).</li>
+                <li>Mất <strong>2 tín hiệu</strong>: Xe giới hạn <strong>&lt; 1100 rpm</strong> &rarr; <strong>xe không chạy được</strong> (chỉ nổ cầm chừng).</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- CHƯƠNG 6 -->
+      <article class="chapter-card" id="ch6">
+        <div class="chapter-header">
+          <div>
+            <span class="badge badge-blue">Chương 6</span>
+            <h2>Cảm biến Nhiệt độ nước làm mát (THW / ECT) &amp; Cảm biến Oxy (OX)</h2>
+          </div>
+          <span class="chapter-pages">Trang 13 – 14, 18 – 19</span>
+        </div>
+
+        <div class="subsec">
+          <h3>6.1. Cảm biến Nhiệt độ nước làm mát (<span class="pin">THW</span> / <span class="pin">ECT</span>)</h3>
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>Nhiệm vụ, Cấu tạo &amp; Bố trí</h4>
+              <ul>
+                <li><strong>Nhiệm vụ:</strong>
+                  <ul>
+                    <li>Xác định nhiệt độ động cơ: T&deg; thấp &rarr; tăng lượng phun (+Q<sub>hc</sub>); T&deg; cao &rarr; ngưng Q<sub>hc</sub>.</li>
+                    <li>Điều khiển góc đánh lửa sớm theo nhiệt độ.</li>
+                    <li>Điều khiển <strong>quạt làm mát</strong>.</li>
+                  </ul>
+                </li>
+                <li><strong>Cấu tạo:</strong> Dùng <strong>nhiệt điện trở âm (NTC)</strong>: khi <strong>T&darr; &rarr; R&uarr;</strong>; khi <strong>T&uarr; &rarr; R&darr;</strong>.</li>
+                <li><strong>Bố trí:</strong> Lắp ở áo nước động cơ hoặc gần van hằng nhiệt.</li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>Mạch cầu phân áp &amp; Phân tích tín hiệu</h4>
+              <p>Nguồn <strong>5V</strong> trong ECU qua điện trở <strong>R<sub>1</sub></strong> nối ra chân <span class="pin">THW</span>, đi qua nhiệt điện trở <strong>R<sub>2</sub></strong> của cảm biến rồi về <span class="pin">E2</span> &rarr; <span class="pin">E1</span> (mass). ECU đọc điện áp rơi trên cầu dưới (<strong>U<sub>THW</sub> = U<sub>R2</sub></strong>):</p>
+              <ul>
+                <li><strong>TH1 (Nước lạnh):</strong> R<sub>2</sub> &uarr; &rarr; U<sub>R2</sub> &uarr; &rarr; <strong>U<sub>THW</sub> cao</strong> &rArr; ECU <strong>tăng Q<sub>hc</sub></strong> (phun đậm), <strong>quạt không quay</strong>.</li>
+                <li><strong>TH2 (Nước nóng):</strong> R<sub>2</sub> &darr; &rarr; U<sub>R2</sub> &darr; &rarr; <strong>U<sub>THW</sub> thấp</strong> &rArr; ECU đưa <strong>Q<sub>hc</sub> = 0</strong>, <strong>quạt quay</strong>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout-danger">
+            <div class="callout-title">Chẩn đoán bệnh lý thực tế của cảm biến THW (ví dụ bị tắc xi / oxy hóa / đứt / chạm mass — Trang 14)</div>
+            <ul style="margin:0; padding-left:1.2rem;">
+              <li><strong>Động cơ nóng (T&deg; cao) nhưng cảm biến báo thấp</strong> (do đứt dây hoặc tiếp xúc kém làm R tăng &rarr; U<sub>THW</sub> cao): ECU tưởng máy đang nguội &rarr; tăng Q<sub>hc</sub> &rarr; hiện tượng <strong>"òa" ga (giữ rpm cao)</strong>, đồng thời <strong>quạt không quay &rarr; quá nhiệt động cơ!</strong></li>
+              <li><strong>Động cơ nguội (T&deg; thấp) nhưng cảm biến báo cao</strong> (do chạm mass làm U<sub>THW</sub> tụt thấp): ECU tưởng máy đang nóng &rarr; ngắt làm đậm &rarr; <strong>đề dai khó nổ</strong>, <strong>quạt quay liên tục</strong>, hòa khí thiếu xăng / hao chậm.</li>
+              <li><em>Mẹo kiểm tra / giả lập:</em> Đo điện trở theo nhiệt độ; có thể gắn nối tiếp/song song thêm điện trở R để tăng/giảm điện áp U<sub>THW</sub> thử quạt.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>6.2. Cảm biến Oxy (Trang 18 – 19)</h3>
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>Cấu tạo, Số lượng &amp; Phân loại chân</h4>
+              <ul>
+                <li><strong>Số lượng:</strong> Đời cũ <strong>1 cảm biến</strong>; Đời mới (có bộ xúc tác khí thải) <strong>2 cảm biến</strong> (trước &amp; sau bầu xúc tác).</li>
+                <li><strong>Các loại số chân:</strong>
+                  <ul>
+                    <li><strong>1 chân:</strong> <span class="pin">OX</span>, mass sườn.</li>
+                    <li><strong>2 chân:</strong> <span class="pin">OX</span>, <span class="pin">E2</span>.</li>
+                    <li><strong>3 chân:</strong> <span class="pin">OX</span>, <span class="pin">HT</span> (dây sấy), mass sườn.</li>
+                    <li><strong>4 chân:</strong> <span class="pin">OX</span>, <span class="pin">E2</span> + 2 chân dây sấy (<span class="pin">HT</span>).</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>So sánh loại Zirconium (ZrO<sub>2</sub>) vs Titanium (TiO<sub>2</sub>)</h4>
+              <ul>
+                <li><strong>Loại Zirconium (ZrO<sub>2</sub>):</strong> Bản chất là <strong>một nguồn điện</strong> (pin điện hóa). Một mặt tiếp xúc khí thải, một mặt tiếp xúc không khí ngoài; phân ly ZrO<sub>2</sub> &rarr; Zr<sup>4+</sup> + 2O<sup>2&minus;</sup> tạo điện áp dựa trên chênh lệch nồng độ Oxy:
+                  <ul>
+                    <li><strong>Hòa khí Đậm (ít Oxy khí thải):</strong> Chênh lệch lớn &rarr; <strong>U<sub>OX</sub> &approx; 0,9 V</strong> &rarr; OPAM dẫn &rarr; ECU hiểu đậm &rarr; <strong>giảm Q<sub>hc</sub></strong>.</li>
+                    <li><strong>Hòa khí Nghèo (nhiều Oxy khí thải):</strong> Chênh lệch nhỏ &rarr; <strong>U<sub>OX</sub> &approx; 0,1 V</strong> &rarr; OPAM ngắt &rarr; <strong>tăng Q<sub>hc</sub></strong>.</li>
+                  </ul>
+                </li>
+                <li><strong>Loại Titanium (TiO<sub>2</sub>):</strong> Bản chất là <strong>một biến trở</strong> (không tự sinh điện):
+                  <ul>
+                    <li><strong>Hòa khí Đậm:</strong> R<sub>CB</sub> &darr; &rarr; U<sub>OX</sub> = <strong>0,9 V</strong> &rarr; OPAM dẫn &rarr; <strong>giảm Q<sub>hc</sub></strong>.</li>
+                    <li><strong>Hòa khí Nhạt:</strong> R<sub>CB</sub> &uarr; &rarr; U<sub>OX</sub> = <strong>0,1 V</strong> &rarr; OPAM ngắt &rarr; <strong>tăng Q<sub>hc</sub></strong>.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CHƯƠNG 7 -->
+      <article class="chapter-card" id="ch7">
+        <div class="chapter-header">
+          <div>
+            <span class="badge badge-blue">Chương 7</span>
+            <h2>Hệ thống Đánh lửa</h2>
+          </div>
+          <span class="chapter-pages">Trang 15 – 18</span>
+        </div>
+
+        <div class="subsec">
+          <h3>7.1. Nhiệm vụ, Phân loại &amp; Cấu tạo Bugi – Bô-bin</h3>
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>Nhiệm vụ &amp; 4 tiêu chí phân loại (Trang 15)</h4>
+              <p><strong>Nhiệm vụ:</strong> Tạo tia lửa điện <strong>đủ năng lượng</strong>, <strong>đúng thời điểm</strong> để đốt cháy hòa khí.</p>
+              <ul>
+                <li><strong>C1:</strong> Đánh lửa vít (cơ khí) &harr; Đánh lửa bán dẫn.</li>
+                <li><strong>C2:</strong> Đánh lửa có bộ chia điện (delco) &harr; Đánh lửa trực tiếp.</li>
+                <li><strong>C3:</strong> Điều khiển góc đánh lửa sớm cơ khí (không ECU) &harr; Điều khiển điện tử (có ECU).</li>
+                <li><strong>C4:</strong> Loại cảm biến: Điện từ (từ quay), Quang, Hall.</li>
+              </ul>
+            </div>
+            <div class="info-box">
+              <h4>Bugi &amp; Cuộn dây đánh lửa (Bô-bin)</h4>
+              <ul>
+                <li><strong>Bugi:</strong> Gồm điện cực bìa (mass) và điện cực trung tâm.
+                  <ul>
+                    <li>Khe hở <strong>quá lớn</strong> &rarr; <strong>mất tia lửa</strong> (không đánh qua được).</li>
+                    <li>Khe hở <strong>quá nhỏ</strong> &rarr; <strong>đánh lửa yếu / dễ đóng muội</strong>.</li>
+                  </ul>
+                </li>
+                <li><strong>Bô-bin:</strong> Là máy biến áp tăng điện áp ắc quy từ <strong>12 V &rarr; 40 kV – 50 kV</strong> (trên sơ đồ ~48 kV), gồm cuộn sơ cấp W<sub>1</sub> và thứ cấp W<sub>2</sub>.</li>
+                <li><strong>Nguyên lý cảm ứng:</strong> Khi khóa đóng, dòng qua W<sub>1</sub> tạo từ trường; khi <strong>ngắt dòng đột ngột qua W<sub>1</sub></strong> &rarr; biến thiên từ thông &rarr; cuộn thứ cấp W<sub>2</sub> sinh ra điện áp cao phóng tia lửa tại bugi.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>7.2. 4 Đời hệ thống đánh lửa &amp; 2 Giai đoạn hoạt động (Trang 15–16)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Thế hệ</th>
+                  <th>Cơ cấu đóng ngắt W<sub>1</sub></th>
+                  <th>Đặc điểm &amp; Nhược điểm</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Đời 1</strong></td>
+                  <td>Đánh lửa Vít (Cam – Vít lửa)</td>
+                  <td>Vít lửa chỉ chịu được dòng nhỏ (&le; 8 A) &rarr; năng lượng tia lửa yếu, mau mòn rỗ tiếp điểm.</td>
+                </tr>
+                <tr>
+                  <td><strong>Đời 2</strong></td>
+                  <td>Bán dẫn – Transistor (IC) không ECU</td>
+                  <td>Dùng IC đóng ngắt dòng lớn hơn, nhưng chưa có ECU &rarr; điều khiển góc đánh lửa sớm bằng cơ khí.</td>
+                </tr>
+                <tr>
+                  <td><strong>Đời 3</strong></td>
+                  <td>Bán dẫn có bộ chia điện + ECU (CB &rarr; ECU &rarr; IC)</td>
+                  <td>Có ECU điều khiển góc đánh lửa sớm điện tử chính xác. Nhược điểm: còn bộ chia điện (delco) và dây phin cao áp.</td>
+                </tr>
+                <tr>
+                  <td><strong>Đời 4</strong></td>
+                  <td>Đánh lửa trực tiếp Bô-bin đơn (Tích hợp IC)</td>
+                  <td>Gộp bô-bin + dây + IC thành 1 cụm, bỏ hẳn delco và dây cao áp. Nhược điểm: nếu hỏng khó sửa rời, chi phí thay cao.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="grid-2">
+            <div class="info-box">
+              <h4>2 Giai đoạn hoạt động (Trang 16)</h4>
+              <ol>
+                <li><strong>GĐ 1 – Ngậm điện (Vít đóng / Transistor dẫn):</strong> Có dòng từ <code>+ Accu &rarr; IGSW &rarr; W1 &rarr; vít/transistor &rarr; mass</code> &rarr; W<sub>1</sub> tạo từ trường tích lũy năng lượng.</li>
+                <li><strong>GĐ 2 – Đánh lửa (Vít hở / Transistor ngắt):</strong> Ngắt đột ngột dòng qua W<sub>1</sub> &rarr; W<sub>2</sub> sinh cao áp &rarr; phóng tia lửa tại bugi.</li>
+              </ol>
+            </div>
+            <div class="info-box">
+              <h4>Tín hiệu <span class="pin">IGT</span> &amp; <span class="pin">IGF</span> trên xe EFI (Trang 15)</h4>
+              <ul>
+                <li><span class="pin">IGT</span>: Xung vuông từ ECU gửi đến IC đánh lửa để điều khiển thời điểm ngậm điện và đánh lửa.</li>
+                <li><span class="pin">IGF</span>: Tín hiệu xác nhận đánh lửa từ IC phản hồi về ECU.</li>
+                <li><strong>Quy tắc bảo vệ (Toyota):</strong> Nếu phun xăng <strong>5 lần liên tiếp không có tín hiệu báo đánh lửa (<span class="pin">IGF</span>)</strong> &rarr; <strong>ECU sẽ ngắt phun xăng</strong>!</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 760 190" width="760" height="190" role="img" aria-label="Sơ đồ đánh lửa EFI với IGT và IGF">
+              <!-- Accu -> IGSW -> W1/W2 -->
+              <rect x="20" y="75" width="60" height="70" rx="6" class="svg-bg svg-stroke" stroke-width="2" />
+              <text x="50" y="110" text-anchor="middle" font-size="12" font-weight="700" class="svg-text">Accu</text>
+              <text x="50" y="128" text-anchor="middle" font-size="11" class="svg-subtext">12V</text>
+              <line x1="50" y1="75" x2="50" y2="35" class="svg-danger" stroke-width="2" />
+              <line x1="50" y1="35" x2="115" y2="35" class="svg-danger" stroke-width="2" />
+              <!-- IGSW -->
+              <line x1="115" y1="35" x2="160" y2="22" class="svg-stroke" stroke-width="2.2" />
+              <text x="138" y="18" text-anchor="middle" font-size="11.5" font-weight="700" class="svg-text">IGSW</text>
+              <line x1="160" y1="35" x2="235" y2="35" class="svg-danger" stroke-width="2" />
+
+              <!-- Bobin W1 W2 -->
+              <rect x="205" y="45" width="110" height="80" rx="6" class="svg-bg svg-muted" stroke-width="1.5" />
+              <text x="235" y="65" font-size="11.5" font-weight="700" class="svg-primary-fill">W1</text>
+              <path d="M235 72 q8 6 0 12 q8 6 0 12 q8 6 0 12" fill="none" class="svg-primary" stroke-width="2" />
+              <line x1="258" y1="55" x2="258" y2="115" class="svg-stroke" stroke-width="2" stroke-dasharray="3,2" />
+              <text x="285" y="65" font-size="11.5" font-weight="700" class="svg-danger-fill">W2</text>
+              <path d="M280 70 q-8 5 0 10 q-8 5 0 10 q-8 5 0 10 q-8 5 0 10" fill="none" class="svg-danger" stroke-width="2" />
+              <!-- High voltage out to Bugi -->
+              <line x1="280" y1="112" x2="280" y2="155" class="svg-danger" stroke-width="2.5" />
+              <rect x="215" y="155" width="130" height="26" rx="5" class="svg-bg svg-danger" stroke-width="1.5" />
+              <text x="280" y="172" text-anchor="middle" font-size="11.5" font-weight="700" class="svg-danger-fill">Delco / Bugi (48 kV)</text>
+
+              <!-- IC đánh lửa -->
+              <rect x="380" y="45" width="130" height="105" rx="8" class="svg-bg svg-stroke" stroke-width="2" />
+              <text x="445" y="66" text-anchor="middle" font-size="12.5" font-weight="700" class="svg-text">IC Đánh lửa</text>
+              <line x1="235" y1="108" x2="235" y2="138" class="svg-primary" stroke-width="2" />
+              <line x1="235" y1="138" x2="430" y2="138" class="svg-primary" stroke-width="2" />
+              <line x1="430" y1="138" x2="430" y2="105" class="svg-primary" stroke-width="2" />
+              <circle cx="430" cy="95" r="15" class="svg-bg svg-stroke" stroke-width="1.8" />
+              <text x="430" y="100" text-anchor="middle" font-size="11" font-weight="700" class="svg-text">T</text>
+              <line x1="430" y1="110" x2="430" y2="170" class="svg-stroke" stroke-width="2" />
+              <line x1="416" y1="170" x2="444" y2="170" class="svg-stroke" stroke-width="2" />
+
+              <!-- ECU -->
+              <rect x="595" y="45" width="145" height="115" rx="8" class="svg-bg svg-primary" stroke-width="2" />
+              <text x="667" y="68" text-anchor="middle" font-size="13" font-weight="700" class="svg-primary-fill">ECU</text>
+              <text x="667" y="145" text-anchor="middle" font-size="10.5" class="svg-danger-fill">Mất IGF 5 lần → Ngắt phun</text>
+
+              <!-- IGT & IGF lines -->
+              <line x1="595" y1="88" x2="510" y2="88" class="svg-primary" stroke-width="2.2" />
+              <polygon points="512,88 521,84 521,92" class="svg-primary-fill" />
+              <text x="553" y="81" text-anchor="middle" font-size="11.5" font-weight="700" class="svg-primary-fill">IGT</text>
+
+              <line x1="510" y1="120" x2="595" y2="120" class="svg-success" stroke-width="2.2" />
+              <polygon points="593,120 584,116 584,124" class="svg-success-fill" />
+              <text x="553" y="113" text-anchor="middle" font-size="11.5" font-weight="700" class="svg-success-fill">IGF</text>
+            </svg>
+            <div class="diagram-caption">Hình 7.1: Mạch điều khiển đánh lửa trên hệ thống EFI với hai tín hiệu IGT và IGF (Trang 15).</div>
+          </div>
+        </div>
+
+        <div class="subsec">
+          <h3>7.3. Các loại Cảm biến Đánh lửa (<span class="pin">G</span> &amp; <span class="pin">Ne</span> — Trang 17–18)</h3>
+          <p><strong>Nhiệm vụ:</strong> (1) Cho biết vị trí piston để xác định thời điểm đánh lửa (tín hiệu <span class="pin">G</span>); (2) Xác định tốc độ động cơ (tín hiệu <span class="pin">Ne</span>).</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Loại cảm biến</th>
+                  <th>Cấu tạo &amp; Dạng tín hiệu</th>
+                  <th>Nguyên lý Ngậm điện &harr; Đánh lửa</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Điện từ</strong><br />(Delco hoặc Trực tiếp 2 chân)</td>
+                  <td>Rô-to có vấu, nam châm vĩnh cửu, cuộn dây.<br /><strong>2 chân &rarr; Xung hình sin</strong>.</td>
+                  <td>Khi rô-to quay làm biến thiên từ thông qua cuộn dây &rarr; sinh dòng xoay chiều hình sin để đóng ngắt Transistor IC đánh lửa.</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Quang</strong><br />(Trong bộ chia điện)</td>
+                  <td>Đĩa nhôm có rãnh, LED, Photo-transistor.</td>
+                  <td>
+                    • <strong>Ngậm điện:</strong> Đĩa nhôm <strong>che</strong> tia sáng &rarr; Photo-transistor ngắt &rarr; V<sub>out</sub> mức cao &rarr; IC dẫn (dòng qua W<sub>1</sub>).<br />
+                    • <strong>Đánh lửa:</strong> Đĩa nhôm <strong>không che</strong> tia sáng &rarr; Photo-transistor dẫn &rarr; V<sub>out</sub> = 0V &rarr; IC ngắt &rarr; đánh lửa.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>3. Hall</strong><br />(Delco hoặc Trực tiếp 3 chân)</td>
+                  <td>Rô-to / cánh chắn, nam châm, phần tử Hall + IC.<br /><strong>3 chân &rarr; Xung vuông</strong>.</td>
+                  <td>
+                    • <strong>Ngậm điện:</strong> Cánh chắn nằm <strong>giữa</strong> nam châm và Hall &rarr; từ trường không xuyên qua Hall &rarr; T<sub>CB</sub> ngắt &rarr; V<sub>out</sub> cao &rarr; T<sub>IC</sub> dẫn.<br />
+                    • <strong>Đánh lửa:</strong> Cánh chắn <strong>không nằm giữa</strong> &rarr; từ trường xuyên qua Hall &rarr; T<sub>CB</sub> dẫn &rarr; V<sub>out</sub> = 0 &rarr; T<sub>IC</sub> ngắt &rarr; đánh lửa.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="callout callout-info"><strong>Vị trí lắp đặt:</strong> Đánh lửa có bộ chia điện đặt cảm biến trong bộ chia điện (Điện từ, Quang, Hall). Đánh lửa trực tiếp bố trí cảm biến ở <strong>trục khuỷu</strong> (chỉ dùng <strong>Điện từ 2 chân</strong> hoặc <strong>Hall 3 chân</strong>).</p>
+        </div>
+      </article>
+
+      <!-- CHƯƠNG 8 -->
+      <article class="chapter-card" id="ch8">
+        <div class="chapter-header">
+          <div>
+            <span class="badge badge-blue">Chương 8</span>
+            <h2>Điều khiển Bơm xăng</h2>
+          </div>
+          <span class="chapter-pages">Trang 19 (và Trang 9)</span>
+        </div>
+
+        <div class="grid-2">
+          <div class="info-box">
+            <h4>1. Điều khiển Bơm xăng KHÔNG qua ECU</h4>
+            <p>Sử dụng công tắc bơm xăng <span class="pin">FC</span> tích hợp trong <strong>cảm biến đo gió loại cánh trượt</strong> (hoặc tiếp điểm khởi động ST):</p>
+            <ul>
+              <li>Khi có gió nạp vào làm cánh trượt mở &rarr; công tắc liên kết cơ khí đóng lại &rarr; nối mass qua <span class="pin">E1</span> cho cuộn dây rơ-le / bơm xăng &rarr; bơm quay.</li>
+              <li>Khi động cơ tắt máy (không có gió) &rarr; cánh trượt đóng &rarr; bơm ngừng để đảm bảo an toàn.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h4>2. Điều khiển Bơm xăng QUA ECU</h4>
+            <p>ECU điều khiển Transistor đóng mass cho cuộn dây rơ-le mở mạch (<span class="pin">FC</span>) cấp nguồn tới chân <span class="pin">FP</span> của bơm nhiên liệu khi có <strong>1 trong 2</strong> tín hiệu:</p>
+            <ul>
+              <li>Tín hiệu <span class="pin">STA</span> (đang vặn chìa khóa khởi động / đề máy).</li>
+              <li>Tín hiệu <span class="pin">NE</span> (động cơ đang quay / nổ máy).</li>
+            </ul>
+            <p style="margin-bottom:0;"><strong>Lưu ý:</strong> Khi chỉ bật công tắc máy (IG ON) mà chưa đề và máy chưa quay &rarr; bơm xăng <strong>không quay</strong>.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-tip">
+          <div class="callout-title">Mẹo kiểm tra nhanh bơm xăng trên giắc chẩn đoán (Trang 19)</div>
+          Nối tắt chân <span class="pin">+B</span> và chân <span class="pin">FP</span> trên giắc chẩn đoán &rarr; khi bật công tắc máy (IG), <strong>bơm xăng sẽ quay liên tục mà không cần khởi động động cơ</strong> (dùng để kiểm tra bơm xăng và áp suất nhiên liệu).
+        </div>
+      </article>
+
+      <!-- BẢNG TRA CỨU CHÂN MẠCH -->
+      <article class="chapter-card" id="pinout">
+        <div class="chapter-header">
+          <div>
+            <span class="badge badge-purple">Tổng hợp tra cứu nhanh</span>
+            <h2>Bảng tra cứu tất cả ký hiệu chân mạch ECU &amp; Cảm biến</h2>
+          </div>
+          <span class="chapter-pages">Toàn bộ 19 trang</span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Ký hiệu chân</th>
+                <th>Tên gọi / Chức năng</th>
+                <th>Thuộc cụm / Giá trị chuẩn</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="pin">+B / +B1 / BAT</span></td><td>Nguồn dương 12V cấp cho ECU (BAT thường trực từ ắc quy)</td><td>Nguồn ECU (~12V)</td></tr>
+              <tr><td><span class="pin">VC</span></td><td>Nguồn dương ổn áp cấp ra cho các cảm biến</td><td>ECU &rarr; Cảm biến (<strong>5 V</strong>)</td></tr>
+              <tr><td><span class="pin">E1</span></td><td>Mass sườn / Mass thiết bị (nối trực tiếp về cực âm ắc quy)</td><td>Mass chính ECU (0 V)</td></tr>
+              <tr><td><span class="pin">E2</span></td><td>Mass hộp / Mass cảm biến (nối vào E1 bên trong ECU, không nối thẳng sườn)</td><td>Mass chung các cảm biến</td></tr>
+              <tr><td><span class="pin">VS</span></td><td>Tín hiệu điện áp đo lưu lượng khí nạp</td><td>MAF cánh trượt (gió &uarr; &rarr; U<sub>VS</sub> &darr;)</td></tr>
+              <tr><td><span class="pin">KS</span></td><td>Tín hiệu xung vuông đo lưu lượng khí nạp</td><td>MAF Karman (0–5 V, gió &uarr; &rarr; xung dày)</td></tr>
+              <tr><td><span class="pin">B / VG+ / VG&minus;</span></td><td>Nguồn 12V, tín hiệu điện áp và mass của MAF dây nhiệt</td><td>MAF dây nhiệt (gió &uarr; &rarr; U<sub>VG+</sub> &uarr;)</td></tr>
+              <tr><td><span class="pin">PIM</span></td><td>Tín hiệu áp suất tuyệt đối đường nạp sau bướm ga</td><td>Cảm biến MAP (hút chân không &rarr; áp giảm về 0V)</td></tr>
+              <tr><td><span class="pin">THA</span></td><td>Tín hiệu nhiệt độ khí nạp</td><td>Tích hợp trên cảm biến đo gió</td></tr>
+              <tr><td><span class="pin">THW / ECT</span></td><td>Tín hiệu nhiệt độ nước làm mát động cơ</td><td>Nhiệt điện trở âm (lạnh &rarr; áp cao; nóng &rarr; áp thấp)</td></tr>
+              <tr><td><span class="pin">VTA / VTA1 / VTA2</span></td><td>Tín hiệu vị trí bướm ga (bướm ga điện dùng 2 tín hiệu VTA1, VTA2)</td><td>Cảm biến TPS (mở lớn &rarr; U<sub>VTA</sub> tăng)</td></tr>
+              <tr><td><span class="pin">IDL</span></td><td>Tín hiệu công tắc báo bướm ga đóng hoàn toàn (không tải)</td><td>TPS 4 chân (đóng hoàn toàn = 0V; mở &gt; 0V)</td></tr>
+              <tr><td><span class="pin">M+ / M&minus;</span></td><td>2 chân cấp nguồn điều khiển mô-tơ bướm ga điện</td><td>Cụm bướm ga điện (loại 6 chân)</td></tr>
+              <tr><td><span class="pin">OX / HT</span></td><td>Tín hiệu cảm biến Oxy / Chân dây sấy nung nóng cảm biến Oxy</td><td>0,9 V (đậm) &harr; 0,1 V (nhạt)</td></tr>
+              <tr><td><span class="pin">G / Ne</span></td><td>Vị trí piston (thời điểm đánh lửa) / Tốc độ động cơ</td><td>Cảm biến trục khuỷu / trục cam (hư khuỷu &rarr; cam dự phòng)</td></tr>
+              <tr><td><span class="pin">IGT / IGF</span></td><td>Xung điều khiển đánh lửa (ECU &rarr; IC) / Tín hiệu báo đánh lửa (IC &rarr; ECU)</td><td>Mất IGF 5 lần liên tiếp &rarr; ECU ngắt phun</td></tr>
+              <tr><td><span class="pin">ST / STA</span></td><td>Tín hiệu khởi động (đề máy) gửi về ECU</td><td>Bật đề &rarr; tăng phun + kích bơm xăng</td></tr>
+              <tr><td><span class="pin">FC / FP</span></td><td>Chân điều khiển rơ-le bơm xăng / Chân cấp nguồn tới bơm nhiên liệu</td><td>Nối tắt <strong>+B &harr; FP</strong> để thử bơm xăng trực tiếp</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeBtn = document.getElementById("themeToggle");
+      const savedTheme = localStorage.getItem("engine_study_theme") || "light";
+      if (savedTheme === "dark") {
+        root.setAttribute("data-theme", "dark");
+        themeBtn.textContent = "☀️ Sáng";
+      }
+
+      themeBtn.addEventListener("click", () => {
+        const isDark = root.getAttribute("data-theme") === "dark";
+        root.setAttribute("data-theme", isDark ? "light" : "dark");
+        localStorage.setItem("engine_study_theme", isDark ? "light" : "dark");
+        themeBtn.textContent = isDark ? "🌙 Tối" : "☀️ Sáng";
+      });
+
+      document.getElementById("printBtn").addEventListener("click", () => window.print());
+
+      // Search filter across chapter cards
+      const searchInput = document.getElementById("searchInput");
+      const chapters = Array.from(document.querySelectorAll(".chapter-card"));
+      searchInput.addEventListener("input", () => {
+        const q = searchInput.value.trim().toLowerCase();
+        chapters.forEach((card) => {
+          if (!q) {
+            card.style.display = "";
+            return;
+          }
+          const match = card.textContent.toLowerCase().includes(q);
+          card.style.display = match ? "" : "none";
+        });
+      });
+
+      // Active TOC highlight on scroll
+      const tocLinks = Array.from(document.querySelectorAll(".toc-link"));
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute("id");
+              tocLinks.forEach((l) => {
+                l.classList.toggle("active", l.getAttribute("href") === "#" + id);
+              });
+            }
+          });
+        },
+        { rootMargin: "-20% 0px -65% 0px" }
+      );
+      chapters.forEach((c) => observer.observe(c));
+    })();
+  </script>
+</body>
+</html>
